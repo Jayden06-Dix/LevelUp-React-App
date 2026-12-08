@@ -81,7 +81,14 @@ I configured `Database:Provider` in `src/LevelUp.Api/appsettings.json` to use **
 
 * Another way AI Overview helped me was with understanding concepts and with sources so I could about what I needed to write. 
 
-* I also used Scrimba's Courses on Tailwind CSS and ReactJS in order to help me build this site. 
+* I also used Scrimba's Courses on Tailwind CSS and ReactJS in order to help me build this site.
+
+ ## Animations, Interactions and Responsive 
+ * I added animations to the retro strips and Heading elements to make the site feel more alive.
+ * I added animations to the buttons and rotation to the rocket image to help show a user that something is/will happen(UX) when and if they press the button.
+ * I also added a 'hover up' transformation with translatY() to the site Logo as I thought it was a nice nod to the "LevelUp" program, I also added decoration to the nav menu items on hover to make the site feel more interactive and to help with UX.
+ * I also added an entrance animation to the Delete Popup, I tried mimicking the MacOS window opening animation.
+ * I made sure the site was responsive and matches the designs given for both Desktop and Mobile.
 
 ## Overall 
 
