@@ -68,7 +68,7 @@ function ViewAllGraduatesPage() {
   return (
     <section className="px-6 py-16 md:px-16">
     <div className="mb-10 flex w-full items-end gap-3 md:mb-16 md:gap-6">
-  <div className="shrink-0">
+  <div className="animate-title shrink-0">
     <p className="text-sm uppercase md:text-lg">Level Up {getCurrentYear()}</p>
     <h1 className="whitespace-nowrap text-[5.5vw] uppercase leading-none sm:text-4xl md:text-5xl lg:text-7xl">
       Graduate List
@@ -119,13 +119,13 @@ function ViewAllGraduatesPage() {
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex flex-col items-end gap-2.5 md:flex-row md:items-center md:justify-center md:gap-3">
-                    <button onClick={() => navigate(paths.viewGraduate(grad.graduateId))} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-orange-400 px-5 py-1.5 text-xs uppercase tracking-wider text-orange-400 transition hover:bg-orange-400/15">
+                    <button onClick={() => navigate(paths.viewGraduate(grad.graduateId))} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-orange-400 px-5 py-1.5 text-xs uppercase tracking-wider text-orange-400 transition hover:bg-orange-400/15 hover:scale-95 active:scale-90">
                       VIEW MODE
                     </button>
-                    <button onClick={() => navigate(paths.updateGraduate(grad.graduateId))} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-green-400 text-green-400 hover:bg-green-400/15 px-5 py-1.5 text-xs uppercase tracking-wider transition">
+                    <button onClick={() => navigate(paths.updateGraduate(grad.graduateId))} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-green-400 text-green-400 hover:bg-green-400/15 px-5 py-1.5 text-xs uppercase tracking-wider transition hover:scale-95 active:scale-90">
                       UPDATE
                     </button>
-                    <button onClick={() => setGraduateToDelete(grad)} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-red-500 px-5 py-1.5 text-xs uppercase tracking-wider text-red-500 transition hover:bg-red-500/15">
+                    <button onClick={() => setGraduateToDelete(grad)} className="w-32 text-center md:w-auto cursor-pointer rounded-full border border-red-500 px-5 py-1.5 text-xs uppercase tracking-wider text-red-500 transition hover:bg-red-500/15 hover:scale-95 active:scale-90">
                       DELETE
                     </button>
                     </div>
@@ -139,8 +139,8 @@ function ViewAllGraduatesPage() {
       </div>
 
       {graduateToDelete && (
-        <div className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
-          <div className="w-full max-w-md bg-[#dff2d8] px-6 py-10 sm:px-8 sm:py-12 text-center text-black shadow-2xl">
+        <div className="animate-backdrop fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+          <div className="animate-mac-popup w-full max-w-md bg-[#dff2d8] px-6 py-10 sm:px-8 sm:py-12 text-center text-black shadow-2xl">
             <p className="text-xs font-bold uppercase tracking-widest">DELETE GRADUATE</p>
             <p className="mt-2 text-4xl font-bold uppercase tracking-wider">DELETE</p>
             <p className="mt-2 text-2xl"><strong className="font-bold">{graduateToDelete.firstName}</strong>{" "}{graduateToDelete.lastName}</p>

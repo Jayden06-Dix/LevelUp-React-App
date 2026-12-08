@@ -79,7 +79,7 @@ function UpdateGraduatePage() {
   return (
     <section className="px-6 py-16 md:px-16">
       <div className="mb-10 flex w-full items-end gap-3 md:mb-16 md:gap-6">
-        <div className="shrink-0">
+        <div className="animate-title shrink-0">
           <p className="text-sm uppercase md:text-lg">Level Up {getCurrentYear()}</p>
             <h1 className="whitespace-nowrap text-[5.5vw] uppercase leading-none sm:text-4xl md:text-5xl lg:text-7xl">
               Update Graduate
@@ -192,10 +192,12 @@ function UpdateGraduatePage() {
         <div className="mt-2 flex justify-center md:mt-0 md:items-end md:justify-end">
           <button
           type="submit"
-          className="inline-flex w-[85%] cursor-pointer items-center justify-center gap-6 rounded-full bg-[#ea1d24] px-6 py-3 font-['Micro_5'] text-2xl font-bold uppercase tracking-wider text-white transition hover:bg-[#c8141a] active:scale-95 md:w-auto md:gap-3 md:px-8 md:py-3.5 md:text-3xl"
+          className="group inline-flex w-[85%] cursor-pointer items-center justify-center gap-6 rounded-full bg-[#ea1d24] px-6 py-3 font-['Micro_5'] text-2xl font-bold uppercase tracking-wider text-white transition-transform duration-200 hover:scale-95 hover:bg-[#c8141a] active:scale-90 md:w-auto md:gap-3 md:px-8 md:py-3.5 md:text-3xl"
           >
             <span>Update Graduate</span>
-            <img src="/assets/icons/rocket_white.webp" alt="" className="h-5 w-auto" />
+            <img  src="/assets/icons/rocket_white.webp" 
+                  alt="" 
+                  className="h-5 w-auto transition-transform duration-300 ease-out group-hover:-rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1" />
           </button>
         </div>
       </form>

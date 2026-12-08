@@ -45,7 +45,7 @@ function Navbar() {
                 <Link
                   to={item.to}
                   aria-current={active ? "page" : undefined}
-                  className={`text-pixel text-sm whitespace-nowrap transition-colors duration-200 hover:text-solar-gold sm:text-xl md:text-3xl ${
+                  className={`hover:line-through decoration-[#ea1d24] text-pixel text-sm whitespace-nowrap transition-colors duration-200 hover:text-solar-gold sm:text-xl md:text-3xl ${
                     active ? "text-solar-gold" : "text-orbit-green"
                   }`}
                 >

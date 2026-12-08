@@ -40,7 +40,7 @@ function ViewGraduatePage() {
   return (
     <section className="px-6 py-16 md:px-16">
       <div className="mb-10 flex w-full items-end gap-3 md:mb-16 md:gap-6">
-        <div className="shrink-0">
+        <div className="animate-title shrink-0">
           <p className="text-sm uppercase md:text-lg">Level Up {getCurrentYear()}</p>
           <h1 className="whitespace-nowrap text-[5.5vw] uppercase leading-none sm:text-4xl md:text-5xl lg:text-7xl">
           View Graduate <span className="hidden md:inline">Details</span>

@@ -23,13 +23,14 @@ function HomePage() {
 
         <Link
           to={paths.graduates}
-          className="text-pixel flex w-fit items-center gap-4 rounded-full bg-rocket-red px-6 py-3 text-base uppercase tracking-wider text-orbit-green sm:text-lg md:px-8 md:text-2xl"
+          className="group inline-flex cursor-pointer items-center justify-center gap-3 rounded-full bg-[#ea1d24] px-8 py-3.5 text-white transition-transform duration-200 hover:scale-95 active:scale-90"
         >
-          <span>View graduates</span>
+          <span>View Graduates</span>
+
           <img
             src="/assets/icons/rocket_white.webp"
             alt=""
-            className="h-5 w-auto shrink-0"
+            className="h-5 w-auto transition-transform duration-300 ease-out group-hover:-rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1"
           />
         </Link>
       </div>
