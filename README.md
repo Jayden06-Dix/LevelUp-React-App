@@ -77,7 +77,7 @@ I configured `Database:Provider` in `src/LevelUp.Api/appsettings.json` to use **
 
 ## DISCLAIMER 
 
-*While I kept my main source of information while building this app to Google, W3 Schools, React.dev Learn and Youtube. I did also use AI, with Google Overview but I limited it to code review(and I made sure it didn't just give me the fixed code but instead told me where my bugs were - I still wrote all the code.) and for debugging especially while dealing with an issue with Github Desktop where for some reason my LevelUp-App folder did not load onto Github. 
+*While I kept my main source of information while building this app to Google, W3 Schools, React.dev Learn, Scrimba Courses and Youtube. I did also use AI, with Google Overview but I limited it to code review(and I made sure it didn't just give me the fixed code but instead told me where my bugs were - I still wrote all the code.) and for debugging especially while dealing with an issue with Github Desktop where for some reason my LevelUp-App folder did not load onto Github. 
 
 * Another way AI Overview helped me was with understanding concepts and with sources so I could about what I needed to write. 
 
